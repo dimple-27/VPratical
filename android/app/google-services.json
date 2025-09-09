@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757709644861",
+    "project_id": "logintestapp-35e0b",
+    "storage_bucket": "logintestapp-35e0b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757709644861:android:06f5ed9fa95b4f9a157654",
+        "android_client_info": {
+          "package_name": "com.dimplepratical"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOVhrtYBzVJ1oQj2wCEz_faamGsKApJmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

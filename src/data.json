@@ -1,0 +1,271 @@
+{
+  "status": true,
+  "statusCode": 200,
+  "message": "Template details retrieved successfully",
+  "data": {
+    "id": 1,
+    "uuid": "51ae2538-96ab-466d-9c92-6bb43d9a22df",
+    "name": "Demo template",
+    "type": "health_questionnaire",
+    "is_active": true,
+    "is_deleted": false,
+    "is_draft": false,
+    "created_at": "2025-08-06T03:41:26.416Z",
+    "sections": [
+      {
+        "id": 8,
+        "uuid": "1cd917d3-1c86-4b6a-b69e-39222aa7eafb",
+        "template_id": 1,
+        "title": "Personal info",
+        "display_order": 4,
+        "type": "health_questionnaire",
+        "is_translation": true,
+        "is_draft": false,
+        "questions": [
+          {
+            "id": 9,
+            "uuid": "2e1ebf5c-a60d-46dc-9e3b-b65e3eed29bf",
+            "section_id": 8,
+            "question": "¿Cuál es su nombre completo?",
+            "type": "text",
+            "allow_multiple": false,
+            "question_type": null,
+            "is_required": true,
+            "is_deleted": false,
+            "is_draft": false,
+            "is_translation": true,
+            "display_order": 1,
+            "questionOptions": [
+              
+            ]
+          },
+          {
+            "id": 10,
+            "uuid": "5d746c4c-005f-4e7d-84d6-5dcc6c848040",
+            "section_id": 8,
+            "question": "Select your blood type",
+            "type": "single_choice",
+            "allow_multiple": false,
+            "question_type": null,
+            "is_required": true,
+            "is_deleted": false,
+            "is_draft": false,
+            "is_translation": true,
+            "display_order": 4,
+            "questionOptions": [
+              {
+                "id": 14,
+                "uuid": "bcddac08-9e44-429c-a245-2898bbcc303b",
+                "question_id": 10,
+                "value": "a_positive",
+                "order_no": 1,
+                "is_translation": true
+              },
+              {
+                "id": 15,
+                "uuid": "6ddcd361-fddc-458b-b5a1-fa1db7c200e8",
+                "question_id": 10,
+                "value": "a_negative",
+                "order_no": 2,
+                "is_translation": true
+              },
+              {
+                "id": 16,
+                "uuid": "2db80b19-944a-4639-8120-62d814ec4e42",
+                "question_id": 10,
+                "value": "b_positive",
+                "order_no": 3,
+                "is_translation": true
+              },
+              {
+                "id": 17,
+                "uuid": "e00e681f-b5ee-4a81-974d-61e7b77f2166",
+                "question_id": 10,
+                "value": "b_negative",
+                "order_no": 4,
+                "is_translation": true
+              },
+              {
+                "id": 18,
+                "uuid": "e2a646e3-caa3-45fc-a2dc-743d86c3cfe6",
+                "question_id": 10,
+                "value": "ab_positive",
+                "order_no": 5,
+                "is_translation": true
+              },
+              {
+                "id": 19,
+                "uuid": "0572576d-a3da-4ea6-943e-ce18a6056a33",
+                "question_id": 10,
+                "value": "ab_negative",
+                "order_no": 6,
+                "is_translation": true
+              },
+              {
+                "id": 20,
+                "uuid": "d990eada-448f-44a0-9f41-11e4d404160b",
+                "question_id": 10,
+                "value": "o_positive",
+                "order_no": 7,
+                "is_translation": true
+              },
+              {
+                "id": 21,
+                "uuid": "51a05d50-4a48-4475-99f8-5a7b2ea9f938",
+                "question_id": 10,
+                "value": "o_negative",
+                "order_no": 8,
+                "is_translation": true
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "uuid": "847e77bd-e6d2-4b13-b513-ace2a657ffc9",
+            "section_id": 8,
+            "question": "Select your blood type",
+            "type": "single_choice",
+            "allow_multiple": false,
+            "question_type": null,
+            "is_required": true,
+            "is_deleted": false,
+            "is_draft": false,
+            "is_translation": true,
+            "display_order": 5,
+            "questionOptions": [
+              {
+                "id": 22,
+                "uuid": "b5d3f025-a3d6-4b2e-8de0-caa73ad4aeda",
+                "question_id": 11,
+                "value": "a_positive",
+                "order_no": 1,
+                "is_translation": true
+              },
+              {
+                "id": 23,
+                "uuid": "50b68394-51bd-4315-81dd-a8761eccd89c",
+                "question_id": 11,
+                "value": "a_negative",
+                "order_no": 2,
+                "is_translation": true
+              },
+              {
+                "id": 24,
+                "uuid": "d15effdd-d30e-400d-8ab4-89f9a0c4fa37",
+                "question_id": 11,
+                "value": "b_positive",
+                "order_no": 3,
+                "is_translation": true
+              },
+              {
+                "id": 25,
+                "uuid": "0e696f77-8660-4560-816d-e43eb9a4d874",
+                "question_id": 11,
+                "value": "b_negative",
+                "order_no": 4,
+                "is_translation": true
+              },
+              {
+                "id": 26,
+                "uuid": "00f5a5db-1405-45c7-98c3-095afafcdf8e",
+                "question_id": 11,
+                "value": "ab_positive",
+                "order_no": 5,
+                "is_translation": true
+              },
+              {
+                "id": 27,
+                "uuid": "83de4872-06c7-40b3-9214-eb446077e273",
+                "question_id": 11,
+                "value": "ab_negative",
+                "order_no": 6,
+                "is_translation": true
+              },
+              {
+                "id": 28,
+                "uuid": "c131cd88-c37c-4f49-88d1-01eeab0144c9",
+                "question_id": 11,
+                "value": "o_positive",
+                "order_no": 7,
+                "is_translation": true
+              },
+              {
+                "id": 29,
+                "uuid": "9bed51fe-d663-4562-80cc-1f8c870bc0f1",
+                "question_id": 11,
+                "value": "o_negative",
+                "order_no": 8,
+                "is_translation": true
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "uuid": "8fd3ef33-e7d4-48e4-b737-979551c5f0d0",
+            "section_id": 8,
+            "question": "Select your blood type",
+            "type": "multi_choice",
+            "allow_multiple": true,
+            "question_type": null,
+            "is_required": true,
+            "is_deleted": false,
+            "is_draft": false,
+            "is_translation": true,
+            "display_order": 6,
+            "questionOptions": [
+              {
+                "id": 30,
+                "uuid": "a2c58d21-e404-46e4-b994-9de828b362c7",
+                "question_id": 12,
+                "value": "a_positive",
+                "order_no": 1,
+                "is_translation": true
+              },
+              {
+                "id": 31,
+                "uuid": "051b5d6b-b77d-4adb-84f8-ab87a80b18e8",
+                "question_id": 12,
+                "value": "a_negative",
+                "order_no": 2,
+                "is_translation": true
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "uuid": "dd43ba11-cf7a-4806-8e23-c2cea3ce3bf5",
+            "section_id": 8,
+            "question": "¿Cuál es su nombre completo?",
+            "type": "text",
+            "allow_multiple": false,
+            "question_type": null,
+            "is_required": true,
+            "is_deleted": false,
+            "is_draft": false,
+            "is_translation": true,
+            "display_order": 8,
+            "questionOptions": [
+              
+            ]
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "uuid": "9037c9ca-7145-4361-b98b-cc96f791dbbf",
+        "template_id": 1,
+        "title": "Qual è il tuo stato di salute attuale?",
+        "display_order": 5,
+        "type": "health_questionnaire",
+        "is_translation": true,
+        "is_draft": false,
+        "questions": [
+          
+        ]
+      }
+    ]
+  },
+  "error": [
+    
+  ]
+}
